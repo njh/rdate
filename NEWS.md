@@ -1,8 +1,12 @@
-2007-11-06 Nicholas J Humfrey <njh@aelius.com>
+News about rdate releases
+=========================
 
-	* Applied patch from 'ezzetabi' which provies a quick fix
-	  for time differences between the server and the client 
-	  when setting the clock.
+Release 0.5.4 - 2007-11-06
+--------------------------
+
+- Applied patch from 'ezzetabi' which provies a quick fix
+	for time differences between the server and the client 
+	when setting the clock.
 
 2004-11-27 Nicholas J Humfrey <njh@aelius.com>
 
