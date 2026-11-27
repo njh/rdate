@@ -1,6 +1,6 @@
 AC_PREREQ([2.69])
 
-AC_INIT([rdate], [1.5],
+AC_INIT([rdate], [1.6],
         [https://github.com/njh/rdate/issues], [rdate],
         [https://github.com/njh/rdate])
 AC_CONFIG_SRCDIR([src/rdate.c])
