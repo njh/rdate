@@ -3,7 +3,6 @@ SUBDIRS = src
 dist_man_MANS = rdate.1
 
 EXTRA_DIST = \
-	autogen.sh \
 	rdate.spec \
 	README.md \
 	NEWS.md
